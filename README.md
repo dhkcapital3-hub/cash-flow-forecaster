@@ -35,7 +35,7 @@ week landing, payroll running ahead of receipts.
 ## Install
 
 ```bash
-pip install cash-flow-forecaster
+pip install git+https://github.com/dhkcapital3-hub/cash-flow-forecaster.git
 ```
 
 Or from source:
