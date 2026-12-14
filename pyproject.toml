@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "cash-flow-forecaster"
 version = "0.1.0"
-description = "Small, auditable 13-week cash flow forecaster for startups: weekly receipts, payments, rolling cash, and crunch flags"
+description = "Small, auditable 13-week cash flow forecaster: weekly receipts, payments, rolling cash, and crunch flags"
 readme = "README.md"
 authors = [{name = "Diana Kwon", email = "godiana1101@gmail.com"}]
 license = {text = "MIT"}
 requires-python = ">=3.10"
-keywords = ["finance", "fp-and-a", "cfo", "startup-finance", "python"]
+keywords = ["finance", "fp-and-a", "cfo", "corporate-finance", "python"]
 classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Developers",

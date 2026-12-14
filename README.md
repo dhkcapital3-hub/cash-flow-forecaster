@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](pyproject.toml)
 
-Small, auditable 13-week cash forecasts for small businesses.
+Small, auditable 13-week cash forecasts for finance teams.
 
 No API keys. No network calls. No black box. Every number can be
 traced back to its inputs, and every draft summary is marked
@@ -14,7 +14,7 @@ Built by Diana Kwon.
 
 ## Who it's for
 
-The founder or fractional CFO who needs to see a cash crunch coming
+The CFO or treasury team that needs to see a cash crunch coming
 while there is still time to act on it — collections slowing, a tax
 week landing, payroll running ahead of receipts.
 
